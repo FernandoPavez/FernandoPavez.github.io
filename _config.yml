@@ -1,0 +1,2 @@
+# GitHub Pages: archivos de trabajo que no deben publicarse como parte del sitio.
+exclude: [CLAUDE.md, PRODUCT.md, DESIGN.md]

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210">
+  <!-- 100 cruces: 57 públicas (azul), 41 privadas (celeste) y 2 de otro tipo (contorno). -->
+  <defs>
+    <path id="cruz" d="M7.5 2h6v5.5h5.5v6h-5.5v5.5h-6v-5.5h-5.5v-6h5.5z"/>
+    <g id="siete">
+      <use href="#cruz" x="0"/>
+      <use href="#cruz" x="21"/>
+      <use href="#cruz" x="42"/>
+      <use href="#cruz" x="63"/>
+      <use href="#cruz" x="84"/>
+      <use href="#cruz" x="105"/>
+      <use href="#cruz" x="126"/>
+    </g>
+    <g id="tres">
+      <use href="#cruz" x="0"/>
+      <use href="#cruz" x="21"/>
+      <use href="#cruz" x="42"/>
+    </g>
+    <g id="fila">
+      <use href="#siete"/>
+      <use href="#tres" x="147"/>
+    </g>
+  </defs>
+
+  <g fill="#1f4fa3">
+    <use href="#fila" y="0"/>
+    <use href="#fila" y="21"/>
+    <use href="#fila" y="42"/>
+    <use href="#fila" y="63"/>
+    <use href="#fila" y="84"/>
+    <use href="#siete" y="105"/>
+  </g>
+
+  <g fill="#a9c0e6">
+    <use href="#tres" x="147" y="105"/>
+    <use href="#fila" y="126"/>
+    <use href="#fila" y="147"/>
+    <use href="#fila" y="168"/>
+    <use href="#siete" y="189"/>
+    <use href="#cruz" x="147" y="189"/>
+  </g>
+
+  <g fill="none" stroke="#1f4fa3" stroke-width="1.5">
+    <use href="#cruz" x="168" y="189"/>
+    <use href="#cruz" x="189" y="189"/>
+  </g>
+</svg>
