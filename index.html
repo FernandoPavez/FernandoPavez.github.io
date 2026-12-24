@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fernando Pavez, desarrollador backend y full stack</title>
-<meta name="description" content="Portafolio de Fernando Pavez: SalaAbierta, ClientFind, Monitor de inventario y Establecimientos de salud. Backend con Node.js, Python y PostgreSQL.">
+<meta name="description" content="Portafolio de Fernando Pavez: SalaAbierta, ClientFind, Monitor de inventario, Establecimientos de salud, Mesa de ayuda y Panel de postulaciones. Node.js, Python, PostgreSQL y React.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,7 +30,7 @@
       <a class="boton secundario" href="assets/cv/Fernando-Pavez-CV.pdf" download>Descargar CV</a>
     </div>
   </div>
-  <ul class="tarjetas" aria-label="Mis cuatro proyectos">
+  <ul class="tarjetas" aria-label="Mis seis proyectos">
     <li>
       <a href="#salaabierta">
         <strong>SalaAbierta</strong>
@@ -56,6 +56,20 @@
       <a href="#salud">
         <strong>Establecimientos de salud</strong>
         <span>Datos abiertos respondidos con SQL.</span>
+        <em>Ver proyecto</em>
+      </a>
+    </li>
+    <li>
+      <a href="#mesa">
+        <strong>Mesa de ayuda</strong>
+        <span>Solicitudes de soporte, equipos y estados.</span>
+        <em>Ver proyecto</em>
+      </a>
+    </li>
+    <li>
+      <a href="#panel">
+        <strong>Panel de postulaciones</strong>
+        <span>Avisa cuándo conviene insistir.</span>
         <em>Ver proyecto</em>
       </a>
     </li>
@@ -247,6 +261,50 @@
         </ul>
         <p class="stack">Python, pandas, SQLite, SQL, pytest y GitHub Actions.</p>
         <a class="boton" href="https://github.com/FernandoPavez/analisis-establecimientos-salud">Ver el código del análisis</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proyecto" id="mesa" aria-labelledby="t-mesa">
+    <div class="dos amplia-derecha">
+      <div class="texto">
+        <h2 id="t-mesa">Mesa de ayuda</h2>
+        <p class="entrada">Registra solicitudes de soporte, sigue su estado y las relaciona con los equipos.</p>
+        <p>Cada solicitud avanza solo por los estados permitidos y guarda su historial. Para marcarla como resuelta hay que escribir la solución.</p>
+        <p>Las reglas están separadas de la interfaz y tienen pruebas automáticas. No hay servidor: los cambios quedan en el navegador de cada persona.</p>
+        <p class="stack">React, TypeScript, Vite, Vitest y Cloudflare Workers.</p>
+        <div class="acciones">
+          <a class="boton" href="https://mesa-de-ayuda.fernandopavez.workers.dev">Probar la mesa de ayuda</a>
+          <a class="boton secundario" href="https://github.com/FernandoPavez/mesa-de-ayuda">Ver el código</a>
+        </div>
+      </div>
+      <figure class="captura">
+        <div class="marco-captura">
+          <img src="assets/img/mesa-de-ayuda.png" width="1440" height="900" loading="lazy" alt="Mesa de ayuda con la lista de solicitudes y el detalle de un notebook que se apaga, en espera de un repuesto">
+        </div>
+        <figcaption>Datos ficticios. Captura pasada a tonos azules.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="proyecto" id="panel" aria-labelledby="t-panel">
+    <div class="dos invertida amplia">
+      <figure class="captura">
+        <div class="marco-captura">
+          <img src="assets/img/panel-postulaciones.png" width="1440" height="900" loading="lazy" alt="Panel de postulaciones que avisa en cuáles conviene insistir, con una línea de tiempo por cargo">
+        </div>
+        <figcaption>Cargos y empresas inventados. Captura pasada a tonos azules.</figcaption>
+      </figure>
+      <div class="texto">
+        <h2 id="t-panel">Panel de postulaciones</h2>
+        <p class="entrada">Sigue postulaciones de trabajo y avisa cuándo conviene insistir.</p>
+        <p>Calcula la sugerencia según la etapa y los días desde el último contacto. No la guarda, porque al día siguiente ya estaría vieja.</p>
+        <p>Muestra un ejemplo con datos inventados. Quien quiera usarlo guarda sus postulaciones en su propio navegador.</p>
+        <p class="stack">React, TypeScript, Vite, Vitest y Cloudflare Workers.</p>
+        <div class="acciones">
+          <a class="boton" href="https://panel-postulaciones.fernandopavez.workers.dev">Probar el panel</a>
+          <a class="boton secundario" href="https://github.com/FernandoPavez/panel-postulaciones">Ver el código</a>
+        </div>
       </div>
     </div>
   </section>
