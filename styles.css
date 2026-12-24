@@ -401,26 +401,22 @@ th {
   color: var(--texto);
 }
 
-/* Captura de ClientFind */
+/* Capturas de las apps */
 figure {
   margin: 0;
 }
 
-/* La captura conserva su luz y toma el azul de la página. */
 .marco-captura {
   position: relative;
-  isolation: isolate;
   overflow: hidden;
   border: 1px solid var(--linea);
   border-radius: 12px;
-  background: var(--azul);
 }
 
 .marco-captura img {
   display: block;
   width: 100%;
   height: auto;
-  mix-blend-mode: luminosity;
 }
 
 figcaption {
@@ -450,15 +446,6 @@ figcaption {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.375rem;
-}
-
-/* Estas capturas mantienen los colores originales de la app. */
-.pantallas .marco-captura {
-  background: none;
-}
-
-.pantallas .marco-captura img {
-  mix-blend-mode: normal;
 }
 
 /* Gráfico de salud */
@@ -634,7 +621,7 @@ footer p {
 }
 
 .animado .solo-animado {
-  display: inline;
+  display: block;
 }
 
 #lamina-mapa {
